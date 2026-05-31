@@ -1,0 +1,30 @@
+# Go
+*.exe
+*.test
+*.prof
+*.wasm
+*.o
+
+# Binaries for programs
+/bin
+/build
+/dist
+
+# Module dependencies
+/vendor
+
+# Generated protobuf files
+pkg/proto/*.pb.go
+
+# Log files
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.bak
